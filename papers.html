@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Papers · Ilya Merkulov</title>
+  <meta name="description" content="Papers by Ilya Merkulov.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <nav>
+      <a class="site-title" href="./">Ilya Merkulov</a>
+      <a class="current" href="papers.html">Papers</a>
+      <a href="talks.html">Talks</a>
+      <a href="cv/cv.pdf">CV</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <aside class="profile">
+      <img src="images/profile.jpg" alt="Ilya Merkulov">
+      <h2>Ilya Merkulov</h2>
+      <p class="role">Weizmann Institute of Science</p>
+      <ul>
+        <li><a href="mailto:ilya.merkulov@weizmann.ac.il">Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0002-1713-9896">ORCID</a></li>
+        <li><a href="https://github.com/iliamark">GitHub</a></li>
+        <li><a class="btn" href="cv/cv.pdf">Download CV</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <h1>Papers</h1>
+      <p>You can also find my papers on <a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ">Google Scholar</a>.</p>
+
+      <h2>Preprints</h2>
+
+      <div class="paper">
+        <p class="title">Cryptographic Characterization of Randomness Certification</p>
+        <p class="authors">Ilya Merkulov and <a href="https://noamcoav.github.io/">Noam Avidan</a></p>
+        <p class="venue">Preprint, 2026</p>
+        <p class="links"><a href="https://arxiv.org/abs/2612.17642">arXiv</a></p>
+        <p class="summary">
+          Can a quantum device prove that the random numbers it hands you are truly random, even if you
+          don't trust it? This is only possible if some problem is hard to solve. We pin down exactly which one:
+          it works if and only if there are puzzles that are easy to create but hard to solve, even for a quantum computer.
+        </p>
+        <details>
+          <summary>Abstract</summary>
+          <p>
+            Certifying randomness from a single quantum device requires a computational assumption.
+            We show that robust proofs of randomness, with a classical verifier that is efficient during
+            the interaction but may take unbounded time to reach its decision, and with entropy certified
+            against an eavesdropper entangled with the prover, exist if and only if post-quantum one-way
+            puzzles exist. As a consequence, post-quantum one-way functions suffice for certified randomness,
+            and so do primitives that may exist even if one-way functions do not, such as pseudorandom states.
+          </p>
+        </details>
+      </div>
+
+      <div class="paper">
+        <p class="title">Randomness Certification from Statistically Hiding Commitments</p>
+        <p class="authors">Ilya Merkulov and Rotem Arnon</p>
+        <p class="venue">Preprint, 2026</p>
+        <p class="links"><a href="https://arxiv.org/abs/2610.25518">arXiv</a></p>
+        <p class="summary">
+          A commitment is a digital sealed envelope: you lock in a value now and reveal it later.
+          We show that envelopes whose contents stay hidden even from someone with unlimited computing power
+          are enough for a quantum device to prove that its random numbers are genuine.
+        </p>
+      </div>
+
+      <h2>Journal Articles</h2>
+
+      <div class="paper">
+        <p class="title">Computational Bell Inequalities</p>
+        <p class="authors">Ilya Merkulov and Rotem Arnon</p>
+        <p class="venue">New Journal of Physics 28, 084502 (2026)</p>
+        <p class="links"><a href="https://arxiv.org/abs/2510.08423">arXiv</a><a href="https://doi.org/10.1088/1367-2630/ae89dc">Journal</a></p>
+        <p class="summary">
+          Classic Bell tests reveal quantum behaviour using two devices that are kept apart so they can't communicate.
+          We show that the same mathematics applies to a single device whose limits are computational rather than physical,
+          which makes protocols for testing one quantum device much simpler to analyse.
+        </p>
+      </div>
+
+      <div class="paper">
+        <p class="title">Entropy Accumulation under Post-Quantum Cryptographic Assumptions</p>
+        <p class="authors">Ilya Merkulov and Rotem Arnon</p>
+        <p class="venue">Entropy 27(8), 772 (2025)</p>
+        <p class="links"><a href="https://arxiv.org/abs/2307.00559">arXiv</a><a href="https://doi.org/10.3390/e27080772">Journal</a></p>
+        <p class="summary">
+          How much randomness can a single quantum device be trusted to produce, assuming only that it can't solve
+          certain problems believed hard even for quantum computers? We give a simple, modular way to prove such
+          guarantees, with explicit numbers.
+        </p>
+      </div>
+
+      <!-- Copy a .paper block for each new paper. -->
+    </main>
+  </div>
+
+  <footer>&copy; 2026 Ilya Merkulov</footer>
+</body>
+</html>
