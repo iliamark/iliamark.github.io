@@ -41,3 +41,24 @@
     media.addEventListener("change", updateButton);
   });
 })();
+
+// Birth certificate: always save the PDF, never open it in a tab
+// (some browsers open PDFs even when the link says "download").
+document.addEventListener("click", function (e) {
+  var link = e.target.closest && e.target.closest("a[data-force-download]");
+  if (!link || !window.fetch || !window.URL) return;
+  e.preventDefault();
+  fetch(link.href)
+    .then(function (r) { return r.arrayBuffer(); })
+    .then(function (buf) {
+      var url = URL.createObjectURL(new Blob([buf], { type: "application/octet-stream" }));
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = link.getAttribute("download") || "download.pdf";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    })
+    .catch(function () { window.location.href = link.href; });
+});
