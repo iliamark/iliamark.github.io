@@ -4,67 +4,91 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Papers · Ilya Merkulov</title>
-  <meta name="description" content="Papers by Ilya Merkulov.">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Papers by Ilya Merkulov on quantum cryptography and certified randomness.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ilya Merkulov">
+  <meta property="og:title" content="Papers · Ilya Merkulov">
+  <meta property="og:description" content="Papers by Ilya Merkulov on quantum cryptography and certified randomness.">
+  <meta property="og:url" content="https://iliamark.github.io/papers.html">
+  <meta property="og:image" content="https://iliamark.github.io/images/profile.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Photo of Ilya Merkulov">
+  <meta name="twitter:card" content="summary">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+  <script src="theme.js?v=5" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="masthead">
     <nav>
       <a class="site-title" href="./">Ilya Merkulov</a>
-      <a class="current" href="papers.html">Papers</a>
+      <a class="current" href="./" title="Back to home">Papers</a>
       <a href="talks.html">Talks</a>
-      <a href="cv/cv.pdf">CV</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
     </nav>
   </header>
 
   <div class="wrap">
     <aside class="profile">
-      <img src="images/profile.jpg" alt="Ilya Merkulov">
+      <div class="portrait">
+        <img src="images/profile.jpg" alt="Ilya Merkulov">
+        <svg class="portrait-bloch" viewBox="-100 -150 230 300" aria-hidden="true">
+          <circle cx="0" cy="0" r="89" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path class="on-photo" d="M -85 0 A 85 40 0 0 0 85 0" fill="none" stroke-width="1.6"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+            <line x1="0" y1="-92" x2="0" y2="-108" stroke-dasharray="2 4"/>
+            <line x1="0" y1="92" x2="0" y2="106" stroke-dasharray="2 4"/>
+            <line x1="64" y1="-64" x2="84" y2="-84" stroke-width="1.8"/>
+          </g>
+          <polygon points="89,-89 84.8,-78.4 78.4,-84.8" fill="currentColor"/>
+          <g fill="currentColor" font-family="'Source Serif 4', Georgia, serif" font-style="italic" font-size="15">
+            <text x="0" y="-114" text-anchor="middle">|0⟩</text>
+            <text x="0" y="123" text-anchor="middle">|1⟩</text>
+            <text x="90" y="-92">|ψ⟩</text>
+          </g>
+        </svg>
+      </div>
       <h2>Ilya Merkulov</h2>
-      <p class="role">Weizmann Institute of Science</p>
-      <ul>
-        <li><a href="mailto:ilya.merkulov@weizmann.ac.il">Email</a></li>
-        <li><a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ">Google Scholar</a></li>
-        <li><a href="https://orcid.org/0009-0002-1713-9896">ORCID</a></li>
-        <li><a href="https://github.com/iliamark">GitHub</a></li>
-        <li><a class="btn" href="cv/cv.pdf">Download CV</a></li>
+      <ul class="contact">
+        <li><i class="fa-solid fa-building-columns fa-fw" aria-hidden="true"></i>Weizmann Institute of Science</li>
+        <li><a href="mailto:ilya.merkulov@weizmann.ac.il"><i class="fa-solid fa-envelope fa-fw" aria-hidden="true"></i>Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar fa-fw" aria-hidden="true"></i>Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0002-1713-9896" target="_blank" rel="noopener"><i class="fa-brands fa-orcid fa-fw icon-orcid" aria-hidden="true"></i>ORCID</a></li>
+        <li><a href="https://github.com/iliamark" target="_blank" rel="noopener"><i class="fa-brands fa-github fa-fw" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="#" onclick="return false;"><i class="fa-solid fa-scroll fa-fw" aria-hidden="true"></i>Birth certificate</a></li>
       </ul>
+      <a class="btn" href="cv/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>Download CV</a>
     </aside>
 
     <main>
+      <a class="back" href="./"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Back to home</a>
       <h1>Papers</h1>
-      <p>You can also find my papers on <a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ">Google Scholar</a>.</p>
+      <p>You can also find my papers on <a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
 
       <h2>Preprints</h2>
 
       <div class="paper">
         <p class="title">Cryptographic Characterization of Randomness Certification</p>
-        <p class="authors">Ilya Merkulov and <a href="https://noamcoav.github.io/">Noam Avidan</a></p>
+        <p class="authors">Ilya Merkulov and <a href="https://noamcoav.github.io/" target="_blank" rel="noopener">Noam Avidan</a></p>
         <p class="venue">Preprint, 2026</p>
-        <p class="links"><a href="https://arxiv.org/abs/2612.17642">arXiv</a></p>
+        <p class="links"><a href="https://arxiv.org/abs/2612.17642" target="_blank" rel="noopener">arXiv</a></p>
         <p class="summary">
           Can a quantum device prove that the random numbers it hands you are truly random, even if you
           don't trust it? This is only possible if some problem is hard to solve. We pin down exactly which one:
           it works if and only if there are puzzles that are easy to create but hard to solve, even for a quantum computer.
         </p>
-        <details>
-          <summary>Abstract</summary>
-          <p>
-            Certifying randomness from a single quantum device requires a computational assumption.
-            We show that robust proofs of randomness, with a classical verifier that is efficient during
-            the interaction but may take unbounded time to reach its decision, and with entropy certified
-            against an eavesdropper entangled with the prover, exist if and only if post-quantum one-way
-            puzzles exist. As a consequence, post-quantum one-way functions suffice for certified randomness,
-            and so do primitives that may exist even if one-way functions do not, such as pseudorandom states.
-          </p>
-        </details>
       </div>
 
       <div class="paper">
         <p class="title">Randomness Certification from Statistically Hiding Commitments</p>
-        <p class="authors">Ilya Merkulov and Rotem Arnon</p>
+        <p class="authors">Ilya Merkulov and <a href="https://sites.google.com/view/rotem-arnon" target="_blank" rel="noopener">Rotem Arnon</a></p>
         <p class="venue">Preprint, 2026</p>
-        <p class="links"><a href="https://arxiv.org/abs/2610.25518">arXiv</a></p>
+        <p class="links"><a href="https://arxiv.org/abs/2610.25518" target="_blank" rel="noopener">arXiv</a></p>
         <p class="summary">
           A commitment is a digital sealed envelope: you lock in a value now and reveal it later.
           We show that envelopes whose contents stay hidden even from someone with unlimited computing power
@@ -76,9 +100,9 @@
 
       <div class="paper">
         <p class="title">Computational Bell Inequalities</p>
-        <p class="authors">Ilya Merkulov and Rotem Arnon</p>
+        <p class="authors">Ilya Merkulov and <a href="https://sites.google.com/view/rotem-arnon" target="_blank" rel="noopener">Rotem Arnon</a></p>
         <p class="venue">New Journal of Physics 28, 084502 (2026)</p>
-        <p class="links"><a href="https://arxiv.org/abs/2510.08423">arXiv</a><a href="https://doi.org/10.1088/1367-2630/ae89dc">Journal</a></p>
+        <p class="links"><a href="https://arxiv.org/abs/2510.08423" target="_blank" rel="noopener">arXiv</a><a href="https://doi.org/10.1088/1367-2630/ae89dc" target="_blank" rel="noopener">Journal</a></p>
         <p class="summary">
           Classic Bell tests reveal quantum behaviour using two devices that are kept apart so they can't communicate.
           We show that the same mathematics applies to a single device whose limits are computational rather than physical,
@@ -88,9 +112,9 @@
 
       <div class="paper">
         <p class="title">Entropy Accumulation under Post-Quantum Cryptographic Assumptions</p>
-        <p class="authors">Ilya Merkulov and Rotem Arnon</p>
+        <p class="authors">Ilya Merkulov and <a href="https://sites.google.com/view/rotem-arnon" target="_blank" rel="noopener">Rotem Arnon</a></p>
         <p class="venue">Entropy 27(8), 772 (2025)</p>
-        <p class="links"><a href="https://arxiv.org/abs/2307.00559">arXiv</a><a href="https://doi.org/10.3390/e27080772">Journal</a></p>
+        <p class="links"><a href="https://arxiv.org/abs/2307.00559" target="_blank" rel="noopener">arXiv</a><a href="https://doi.org/10.3390/e27080772" target="_blank" rel="noopener">Journal</a><a href="https://www.youtube.com/watch?v=1Fie3yAPCU0" target="_blank" rel="noopener">Talk (QCrypt 2023)</a></p>
         <p class="summary">
           How much randomness can a single quantum device be trusted to produce, assuming only that it can't solve
           certain problems believed hard even for quantum computers? We give a simple, modular way to prove such

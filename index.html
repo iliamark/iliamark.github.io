@@ -4,8 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ilya Merkulov</title>
-  <meta name="description" content="Ilya Merkulov, Weizmann Institute of Science. Quantum cryptography and certified randomness.">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="PhD candidate at the Weizmann Institute of Science working on quantum cryptography and certified randomness.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ilya Merkulov">
+  <meta property="og:title" content="Ilya Merkulov">
+  <meta property="og:description" content="PhD candidate at the Weizmann Institute of Science working on quantum cryptography and certified randomness.">
+  <meta property="og:url" content="https://iliamark.github.io/">
+  <meta property="og:image" content="https://iliamark.github.io/images/profile.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Photo of Ilya Merkulov">
+  <meta name="twitter:card" content="summary">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+  <script src="theme.js?v=5" defer></script>
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
   <header class="masthead">
@@ -13,28 +29,46 @@
       <a class="site-title" href="./">Ilya Merkulov</a>
       <a href="papers.html">Papers</a>
       <a href="talks.html">Talks</a>
-      <a href="cv/cv.pdf">CV</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
     </nav>
   </header>
 
   <div class="wrap">
     <aside class="profile">
-      <img src="images/profile.jpg" alt="Ilya Merkulov">
+      <div class="portrait">
+        <img src="images/profile.jpg" alt="Ilya Merkulov">
+        <svg class="portrait-bloch" viewBox="-100 -150 230 300" aria-hidden="true">
+          <circle cx="0" cy="0" r="89" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path class="on-photo" d="M -85 0 A 85 40 0 0 0 85 0" fill="none" stroke-width="1.6"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+            <line x1="0" y1="-92" x2="0" y2="-108" stroke-dasharray="2 4"/>
+            <line x1="0" y1="92" x2="0" y2="106" stroke-dasharray="2 4"/>
+            <line x1="64" y1="-64" x2="84" y2="-84" stroke-width="1.8"/>
+          </g>
+          <polygon points="89,-89 84.8,-78.4 78.4,-84.8" fill="currentColor"/>
+          <g fill="currentColor" font-family="'Source Serif 4', Georgia, serif" font-style="italic" font-size="15">
+            <text x="0" y="-114" text-anchor="middle">|0⟩</text>
+            <text x="0" y="123" text-anchor="middle">|1⟩</text>
+            <text x="90" y="-92">|ψ⟩</text>
+          </g>
+        </svg>
+      </div>
       <h2>Ilya Merkulov</h2>
-      <p class="role">Weizmann Institute of Science</p>
-      <ul>
-        <li><a href="mailto:ilya.merkulov@weizmann.ac.il">Email</a></li>
-        <li><a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ">Google Scholar</a></li>
-        <li><a href="https://orcid.org/0009-0002-1713-9896">ORCID</a></li>
-        <li><a href="https://github.com/iliamark">GitHub</a></li>
-        <li><a class="btn" href="cv/cv.pdf">Download CV</a></li>
+      <ul class="contact">
+        <li><i class="fa-solid fa-building-columns fa-fw" aria-hidden="true"></i>Weizmann Institute of Science</li>
+        <li><a href="mailto:ilya.merkulov@weizmann.ac.il"><i class="fa-solid fa-envelope fa-fw" aria-hidden="true"></i>Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5g-Qri8AAAAJ" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar fa-fw" aria-hidden="true"></i>Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0002-1713-9896" target="_blank" rel="noopener"><i class="fa-brands fa-orcid fa-fw icon-orcid" aria-hidden="true"></i>ORCID</a></li>
+        <li><a href="https://github.com/iliamark" target="_blank" rel="noopener"><i class="fa-brands fa-github fa-fw" aria-hidden="true"></i>GitHub</a></li>
+        <li><a href="#" onclick="return false;"><i class="fa-solid fa-scroll fa-fw" aria-hidden="true"></i>Birth certificate</a></li>
       </ul>
+      <a class="btn" href="cv/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>Download CV</a>
     </aside>
 
     <main>
       <h1>About</h1>
       <p>
-        I'm a PhD student at the Weizmann Institute of Science, advised by Rotem Arnon.
+        I'm a PhD candidate at the Weizmann Institute of Science, advised by <a href="https://sites.google.com/view/rotem-arnon" target="_blank" rel="noopener">Rotem Arnon</a>.
         I work on quantum cryptography: what quantum computers mean for secrecy, trust and security.
       </p>
 
